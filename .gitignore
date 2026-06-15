@@ -1,0 +1,10 @@
+candidates.jsonl
+candidates.jsonl.gz
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db

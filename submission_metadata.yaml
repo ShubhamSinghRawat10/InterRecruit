@@ -1,0 +1,50 @@
+team_name: "InterRecruit"
+
+primary_contact:
+  name: "TODO"
+  email: "TODO"
+  phone: "TODO"
+
+team_members:
+  - name: "TODO"
+    email: "TODO"
+    role: "Builder"
+
+github_repo: "TODO"
+sandbox_link: "TODO"
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./team_interrecruit.csv"
+
+compute:
+  platform: "Local Windows laptop CPU"
+  cpu_cores: 12
+  ram_gb: 16
+  python_version: "3.13.7"
+  os: "Microsoft Windows 11 Home Single Language"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+ai_tools_used:
+  - "ChatGPT / Codex"
+
+ai_usage_summary: |
+  Used AI assistance to inspect the challenge bundle, design a transparent CPU-only scorer,
+  implement the ranker and dashboard, and validate the submission format. No candidate
+  ranking step depends on hosted AI APIs.
+
+methodology_summary: |
+  Transparent rule-based ranker for the Senior AI Engineer JD. Career-history evidence
+  for production ranking, retrieval, semantic search, recommendation systems, evaluation
+  frameworks, and behavioral reranking dominates the score. Skills, title, product-company
+  fit, location, education, and Redrob behavioral availability signals support the decision.
+  Consistency checks penalize honeypot-like profiles with mismatched experience, impossible
+  startup dates, senior-title inconsistencies, or suspicious skill-duration patterns.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
